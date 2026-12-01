@@ -67,12 +67,15 @@ When you launch the program for the first time with new ROMs, it generates `.ini
 
 首次執行啟動器並掃描到新遊戲時，程式會自動建立 `UTF-8` 編碼的 `.ini` 檔案，格式如下：
 
-```DynastyWars_32xM.ini```
+```
+DynastyWars_32xM.ini
 title:吞食天地 (Dynasty Wars)
 Rank:1
 Description:於 1989 年推出的清版動作街機遊戲，改編自本宮宏志的同名漫畫，劇情涵蓋黃巾之亂到討伐董卓。
 ```
-```WoF_32xM.ini```
+
+```
+WoF_32xM.ini
 title:天地を喰らうII 赤壁の戦い
 priority:2
 Description:於 1992 年推出的大型電玩橫向捲軸清版動作遊戲，改編自本宮宏志漫畫《吞食天地》，劇情涵蓋博望坡之戰到赤壁之戰。
