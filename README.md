@@ -41,7 +41,7 @@ Place `picolauncher.py` (or the compiled `.exe`) in the same root directory as `
 ```text
 PicoDrive/
 ├── PicoDrive.exe                      # PicoDrive-win32-2.05-7cbcd41
-├── picolauncher.py
+├── picolauncher.exe
 └── rom/
     ├── TenchioKurau/                  # Subdirectory (CD/CUE games) / 子目錄（適合 CD/CUE 遊戲）
     │   ├── DynastyWars_32xM.cue       # ROM file (prioritized) / 優先載入的 ROM 檔
