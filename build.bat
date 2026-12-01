@@ -1,0 +1,1 @@
+python -m PyInstaller --onefile --noconsole --name="picolauncher" picolauncher.py
